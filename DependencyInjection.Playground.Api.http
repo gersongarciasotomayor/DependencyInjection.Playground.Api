@@ -1,0 +1,12 @@
+@DependencyInjection.Playground.Api_HostAddress = http://localhost:5164
+
+POST {{DependencyInjection.Playground.Api_HostAddress}}/api/orders
+Content-Type: application/json
+Accept: application/json
+
+{
+  "customerName": "Gerson",
+  "amount": 25.5
+}
+
+###
